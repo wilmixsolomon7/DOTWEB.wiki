@@ -1,6 +1,9 @@
 Welcome to the DOTWEB wiki!
 ============================
 
+# DOTWEB
+ DOTWEB  is  the WORLD  most  Advanced and  powerful  Programming  Language invented in  JAS  AND  WEBC  by   wilmix  jemin j  at  year 2016  for year  2017.  and it  is  ranked  as  Z'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''( and  so-on)
+
 
 DOTWEB
 ======
@@ -46,7 +49,7 @@ ADVANTAGES:
 
 a) Behave like  JWEB, cdollar,gdollar,sling,CWEB,WAS,JSTAR,JDollar.
 
-b) Most Powerful  than  Aliens  and  Antichrist  Technology.
+b) Most Advanced  Programming  Language  than  all
 
 c) It  is  used  in Internal Advanced Business.
 
@@ -55,6 +58,21 @@ d) It  Uses  EMC and  EML  to maintain  economic prosperity.
 e)  Behave like JSWORD  and ADOLLAR.
 
 f)  It  Contains  Advanced  Business.
+
+g) It  contains  lot  of  Advanced oops  concepts
+
+and most  standard  P.l.
+
+
+
+WHY DOTWEB p.l   is   MostAdvanced ?
+===================================
+
+A) To maintain  prosperity in otherwords  there  is no way for  prosperity.
+
+b)  In order  to fullfill Internal  Advanced  Business  rules.
+
+
 
 
 
@@ -241,8 +259,6 @@ DOTWEB.PRINTLN(""+ar);
 
 
 </DOTWEB>
-
-
 
 
 
